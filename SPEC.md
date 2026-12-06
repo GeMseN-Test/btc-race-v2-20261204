@@ -59,6 +59,13 @@
   tapi tidak rugi; di race naik ikut).
 - (H3) Validasi ulang keluarga A di jendela NAIK/SIDEWAYS dulu — kalau di sana
   pun tidak tembus +$32,60, buang keluarga ini sepenuhnya.
+- (H4) Bollinger mean-reversion (M1, dari FreeLLMAPI): SUDAH diuji — W0 -$13,07,
+  W1 +$1,09, W2 -$34,37, Wdev -$8,89. Rugi/trade kecil tapi tetap gagal gate.
+  Varian: exit lebih lambat (tahan sampai +2 ATR) atau entry cuma setelah
+  lower-band touch 2x.
+- (H5) Base breakout (M2, dari FreeLLMAPI): SUDAH diuji — 0 trade di semua
+  jendela (base 60 mnt range <=1,5% tidak pernah terbentuk saat crash).
+  Longgarkan ke range <=2,5% / base 30 mnt kalau mau coba lagi.
 
 ## 6. Aturan main (warisan fail_trading.json)
 - Backtest vs buy-and-hold dulu; kalau kalah dari hold, jangan submit.
